@@ -11,5 +11,5 @@ Open `index.html` directly in a browser or serve the folder with any static host
 
 ## Interest form
 
-"Confirm your interest" / "Join as partner" open a form dialog. Submissions are sent via [FormSubmit](https://formsubmit.co) to the address in `FORM_ENDPOINT` (script at the bottom of `index.html`).
+"Get your ticket" buttons link to Eventbrite. The organisation tile and "Representing an organisation? Get involved" open a form dialog for organisations who want to take part. Submissions are sent via [FormSubmit](https://formsubmit.co) to the address in `FORM_ENDPOINT` (script at the bottom of `index.html`).
 The very first submission triggers a one-time activation email to that address; submissions are only delivered after clicking the activation link.
